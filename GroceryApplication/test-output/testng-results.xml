@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-12T21:35:30 EDT" name="Suite" finished-at="2026-03-12T21:35:51 EDT" duration-ms="20616">
+    <groups>
+    </groups>
+    <test started-at="2026-03-12T21:35:30 EDT" name="Test" finished-at="2026-03-12T21:35:51 EDT" duration-ms="20616">
+      <class name="testScript.AdminTest">
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.AdminTest@7857fe2]" started-at="2026-03-12T21:35:30 EDT" name="initialiseBrowser" finished-at="2026-03-12T21:35:35 EDT" duration-ms="5369" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="verifywhetherUserCanAbleToSearchByNewlyaddedUser()[pri:0, instance:testScript.AdminTest@7857fe2]" started-at="2026-03-12T21:35:36 EDT" name="verifywhetherUserCanAbleToSearchByNewlyaddedUser" description="user can able to search by newly added user" finished-at="2026-03-12T21:35:39 EDT" duration-ms="3660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifywhetherUserCanAbleToSearchByNewlyaddedUser -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.AdminTest@7857fe2]" started-at="2026-03-12T21:35:39 EDT" name="closeBrowser" finished-at="2026-03-12T21:35:39 EDT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifywhetherUserCanAbleToSearchByNewlyaddedUser status=SUCCESS method=AdminTest.verifywhetherUserCanAbleToSearchByNewlyaddedUser()[pri:0, instance:testScript.AdminTest@7857fe2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="initialiseBrowser(java.lang.String)[pri:0, instance:testScript.AdminTest@7857fe2]" started-at="2026-03-12T21:35:39 EDT" name="initialiseBrowser" finished-at="2026-03-12T21:35:45 EDT" duration-ms="6217" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialiseBrowser -->
+        <test-method signature="verifywhetherUserCanAbletoAddnewAdminUsers()[pri:0, instance:testScript.AdminTest@7857fe2]" started-at="2026-03-12T21:35:45 EDT" name="verifywhetherUserCanAbletoAddnewAdminUsers" description="user can able to add new admin users" finished-at="2026-03-12T21:35:51 EDT" duration-ms="5350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifywhetherUserCanAbletoAddnewAdminUsers -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testScript.AdminTest@7857fe2]" started-at="2026-03-12T21:35:51 EDT" name="closeBrowser" finished-at="2026-03-12T21:35:51 EDT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifywhetherUserCanAbletoAddnewAdminUsers status=SUCCESS method=AdminTest.verifywhetherUserCanAbletoAddnewAdminUsers()[pri:0, instance:testScript.AdminTest@7857fe2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testScript.AdminTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

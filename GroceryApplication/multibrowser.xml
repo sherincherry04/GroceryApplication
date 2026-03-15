@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="multibrowser" parallel="classes"> <!-- xml STARTS HERE -->
+
+	<test thread-count="5" name="Test1">
+	<parameter name="browsers" value="firefox"></parameter>
+		<classes>
+			<class name="testScript.ManageNewsTest">
+			<methods><include name="verifyWhetherUsercanAbleTosearchNews"></include></methods>
+		</class> 
+	</classes>
+	</test>
+	<test thread-count="5" name="Test2"> <!-- to avoid overlap -->
+	<parameter name="browsers" value="chrome"></parameter>
+		<classes>
+			<class name="testScript.HomeTest">
+			
+		</class> 
+	</classes>
+</test>
+</suite> 
